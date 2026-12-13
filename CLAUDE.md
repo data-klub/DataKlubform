@@ -69,3 +69,10 @@ uv run upload                             # push data/raw to the Databricks Volu
 Some contributors are learning. When asked to explain, explain the *why* before the *how*,
 and prefer guiding with steps and hints over writing the full solution, unless the person
 explicitly asks for the code.
+
+## Weekly planning with Claude
+
+The user plans each week in one session (`/weekly-plan`, see `.claude/skills/weekly-plan/SKILL.md`).
+Every task becomes a nested session with a model and effort from that file's routing table.
+Leftovers become issues; where they live (GitHub or Linear) is still undecided, so until then
+they go to `docs/backlog.md`.
